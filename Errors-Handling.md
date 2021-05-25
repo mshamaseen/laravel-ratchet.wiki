@@ -1,0 +1,3 @@
+Change the default exception from the published laravel ratchet config to your exception, whenever an exception happen in websocket, the websocket will search for the `report` method in your chosen exception and execute it, feel free to do any kind of report you want.
+
+Note: actually, the exception won't be thrown, all what this does is to call the `report` method and pass the exception to it, Laravel Handler won't be called.
