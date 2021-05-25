@@ -19,7 +19,7 @@ Note: The default listening port for ZMQ is 5555, If you want to listen on anoth
 
 
 ### Run custom function from the WebSocket
-To make the WebSocket run a custom function, call `Call` method in Laravel, like the following:
+To make the WebSocket run a custom function, call `call` method in Laravel, like the following:
 
 ```php
 WebSocket::call($classNamespace,$method,... $arg);
